@@ -4,7 +4,7 @@
         "nombre": "Alvaro",
         "email": "alvarosanchezsegura40@gmail.com",
         "passwordHash": "$2y$12$bmNaCXrxoTlHfZOtpyNrB.GVR5M\/IsL.5tyztAN9DrrFnwkbAk8Fe",
-        "rol": "ROLE_USER"
+        "rol": "ROLE_ADMIN"
     },
     {
         "id": 2,

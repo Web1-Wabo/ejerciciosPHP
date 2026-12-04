@@ -45,7 +45,17 @@
                     <button>Añadir a favoritos</button>
                 </form>
             <?php endif?>
-            
+            <br>
+            <form action="" method="post">
+                <input type="hidden" name="id" value="<?= $libro->id ?>">
+                <button>Borrar libro</button>
+            </form>
         <?php endforeach; ?>
     </ul>
+
+    <hr>
+    <form action="" method="post">
+        <input type="hidden" name="libroNuevo" id="libroNuevo">
+        <button>Crear libro</button>
+    </form>
 <?php endif; ?>

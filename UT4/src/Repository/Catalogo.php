@@ -65,4 +65,10 @@ final class Catalogo
         }
         $this->archivo->escribir($filas);
     }
+
+    private function borrar(int $id): void{
+        if($this->buscarPorId($id) !== null){
+            
+        }
+    }
 }
