@@ -1,6 +1,8 @@
 <?php
     declare(strict_types=1);
 
+    namespace Archivo\Seguridad;
+
 use Archivo\Seguridad\Sesion;
 use Archivo\Soporte\Vista;
 
